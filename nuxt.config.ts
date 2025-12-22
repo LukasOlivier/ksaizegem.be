@@ -1,8 +1,11 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import tailwindcss from '@tailwindcss/vite';
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
+
+  vite: { plugins: [tailwindcss()] },
 
   app: {
     head: {
@@ -98,7 +101,6 @@ export default defineNuxtConfig({
     '@nuxt/fonts',
     '@nuxt/icon',
     '@nuxt/image',
-    '@nuxtjs/tailwindcss',
     '@nuxtjs/seo',
   ],
 
@@ -109,4 +111,6 @@ export default defineNuxtConfig({
       'KSA Izegem: sinds 1928 plezier met zaterdagnamiddagspelletjes, kampen, weekends en activiteiten voor kinderen en jongeren in Izegem.',
     defaultLocale: 'nl-BE',
   },
+
+  css: ['./app/assets/css/main.css'],
 });
