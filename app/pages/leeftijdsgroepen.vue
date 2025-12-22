@@ -89,7 +89,7 @@
           :key="group.name"
           :class="[
             'relative flex flex-col items-center justify-between gap-10',
-            idx % 2 === 1 ? 'md:flex-row-reverse' : 'md:flex-row',
+            (idx as number) % 2 === 1 ? 'md:flex-row-reverse' : 'md:flex-row',
           ]"
         >
           <NuxtImg
@@ -107,7 +107,7 @@
             <p class="text-gray-700 leading-relaxed">
               {{ group.description }}
             </p>
-            <!-- Open PDF button with icon -->
+            <!-- Not used by members, so commented out for now
             <a
               v-if="group.schedule"
               :href="group.schedule"
@@ -118,6 +118,7 @@
               <Icon name="mdi:file-pdf-box" size="22" />
               Programma boekje
             </a>
+             -->
           </div>
         </div>
       </div>
