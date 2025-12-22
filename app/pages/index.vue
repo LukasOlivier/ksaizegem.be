@@ -73,7 +73,7 @@
         <h2 class="text-5xl mb-6">Algemeen</h2>
         <p class="text-gray-700 mb-6">
           We heten je welkom op de site van KSA Izegem (Katholieke Studenten
-          Actie). We zijn een jeugdbeweging die al van 1932 de Izegemse jeugd
+          Actie). We zijn een jeugdbeweging die al van 1928 de Izegemse jeugd
           begeestert. Dit aan de hand van allerhande activiteiten die zich
           afspelen in de binnen- en buitenlucht. Uiteraard is dit niet het enige
           dat wij binnen KSA doen. Wij organiseren ook kampen, weekend, speciale
