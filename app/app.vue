@@ -12,7 +12,6 @@
       { name: 'googlebot', content: 'index,follow' },
       { property: 'og:site_name', content: 'KSA Izegem' },
       { property: 'og:locale', content: 'nl_BE' },
-      { name: 'twitter:site', content: '@ksaizegem' },
       { name: 'theme-color', content: '#ffffff' },
     ],
   });

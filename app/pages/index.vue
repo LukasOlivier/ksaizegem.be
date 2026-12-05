@@ -9,17 +9,12 @@
       'Ontdek KSA Izegem: een jeugdbeweging vol avontuur, vriendschap en plezier voor alle leeftijdsgroepen. Sinds 1928 actief in Izegem.',
     ogImage: '/index-hero.jpeg',
     ogImageAlt: 'KSA Izegem kinderen aan het spelen',
+    ogImageWidth: 1758,
+    ogImageHeight: 1318,
     ogType: 'website',
     ogUrl: 'https://ksaizegem.be',
-    twitterCard: 'summary_large_image',
-    twitterTitle: 'KSA Izegem',
-    twitterDescription:
-      'Ontdek KSA Izegem: een jeugdbeweging vol avontuur, vriendschap en plezier voor alle leeftijdsgroepen.',
-    twitterImage: '/index-hero.jpeg',
     robots: 'index,follow',
     author: 'KSA Izegem',
-    keywords:
-      'KSA, Izegem, jeugdbeweging, kinderen, jongeren, kampen, activiteiten, katholiek, spelletjes, weekend, West-Vlaanderen',
   });
 
   // Canonical URL
